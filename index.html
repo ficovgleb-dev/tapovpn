@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b1d">
+  <meta name="description" content="TapoVPN — демонстрационный интерфейс проекта о приватности.">
+  <title>TapoVPN — твой интернет, твои правила</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#" aria-label="TapoVPN — главная"><span class="brand-mark">T</span><span>Tapo<span class="brand-accent">VPN</span></span></a>
+    <nav><a href="#features">Возможности</a><a href="#servers">Локации</a><a href="#about">О проекте</a></nav>
+    <a class="nav-cta" href="#connect">Открыть панель <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> ТВОЯ ЦИФРОВАЯ СВОБОДА</div>
+        <h1>Интернет без<br><span>лишних границ.</span></h1>
+        <p class="hero-lead">TapoVPN — проект о приватности, свободе и простом доступе к защищённому соединению. Начни с удобной панели управления.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#connect">Попробовать интерфейс <span>→</span></a><a class="button button-quiet" href="#features">Узнать больше</a></div>
+        <div class="trust-row"><span class="trust-icon">✦</span><span>Простой интерфейс</span><i></i><span>Для всех устройств</span></div>
+      </div>
+      <div class="hero-art" aria-label="Иллюстрация цифровой защиты"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="shield"><div class="shield-inner">T<span>✓</span></div></div><div class="float-card card-top"><span class="tiny-dot"></span> Tapo protection</div><div class="float-card card-bottom"><span class="signal">⌁</span><span><b>Твоя сеть</b><small>Под контролем</small></span></div></div>
+    </section>
+    <section class="connect-section wrap" id="connect">
+      <div class="section-heading"><div><div class="eyebrow">ПАНЕЛЬ УПРАВЛЕНИЯ</div><h2>Твой TapoVPN</h2></div><span class="demo-label"><span></span> ДЕМО-ИНТЕРФЕЙС</span></div>
+      <div class="dashboard">
+        <div class="dash-main">
+          <div class="dash-top"><div><span class="muted">СОСТОЯНИЕ ИНТЕРФЕЙСА</span><h3 id="statusTitle">Пока не включено</h3></div><div class="status-icon" id="statusIcon">◌</div></div>
+          <p class="dash-description" id="statusText">Выбери локацию и нажми кнопку, чтобы посмотреть демонстрацию панели.</p>
+          <div class="connection-line"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <button class="connect-button" id="connectButton"><span class="power">⏻</span><span id="buttonText">Запустить демо</span></button>
+          <div class="dash-foot"><span>◈ Шифрование: <b>не активно</b></span><span>◷ Демо-время: <b id="duration">00:00:00</b></span></div>
+        </div>
+        <aside class="dash-side"><div class="side-label">ВЫБЕРИ ЛОКАЦИЮ</div><label class="server-select-label" for="serverSelect">Демо-локация</label>
+          <select id="serverSelect"><option value="Нидерланды">🇳🇱 Нидерланды — Amsterdam</option><option value="Германия">🇩🇪 Германия — Frankfurt</option><option value="Франция">🇫🇷 Франция — Paris</option><option value="США">🇺🇸 США — New York</option><option value="Япония">🇯🇵 Япония — Tokyo</option></select>
+          <div class="server-info"><span class="server-dot"></span><span><b>Локация выбрана</b><small id="serverName">Нидерланды</small></span></div>
+          <div class="side-note">Демонстрационный выбор: страна не меняет IP-адрес и не создаёт VPN-туннель.</div>
+        </aside>
+      </div>
+      <p class="disclaimer">Важно: это только сайт-прототип. Кнопка имитирует работу интерфейса и не защищает трафик. Для настоящего VPN понадобится сервер и клиент WireGuard или другая VPN-технология.</p>
+    </section>
+    <section class="features wrap" id="features"><div class="eyebrow">ПОЧЕМУ TAPOVPN</div><h2>Всё важное — <span>под рукой.</span></h2>
+      <div class="feature-grid"><article class="feature-card"><div class="feature-icon">◈</div><h3>Приватность</h3><p>Проектируем сервис с фокусом на приватность и понятные настройки.</p></article><article class="feature-card"><div class="feature-icon">⚡</div><h3>Просто и понятно</h3><p>Минималистичная панель без лишних шагов и сложных меню.</p></article><article class="feature-card"><div class="feature-icon">◎</div><h3>Разные устройства</h3><p>Адаптивный дизайн для мобильных телефонов, планшетов и компьютеров.</p></article></div>
+    </section>
+    <section class="locations wrap" id="servers"><div><div class="eyebrow">МИР БЛИЖЕ</div><h2>Локации для<br><span>твоего выбора.</span></h2><p>В интерфейсе доступны демонстрационные локации. Реальные серверы можно добавить позже.</p></div>
+      <div class="location-list"><div><span>🇳🇱</span><b>Нидерланды</b><small>Amsterdam</small><em>DEMO</em></div><div><span>🇩🇪</span><b>Германия</b><small>Frankfurt</small><em>DEMO</em></div><div><span>🇫🇷</span><b>Франция</b><small>Paris</small><em>DEMO</em></div><div><span>🇺🇸</span><b>США</b><small>New York</small><em>DEMO</em></div><div><span>🇯🇵</span><b>Япония</b><small>Tokyo</small><em>DEMO</em></div></div>
+    </section>
+    <section class="about wrap" id="about"><div class="about-box"><div class="brand"><span class="brand-mark">T</span><span>Tapo<span class="brand-accent">VPN</span></span></div><h2>Свобода начинается<br>с хороших решений.</h2><p>TapoVPN — независимый проект. Мы начинаем с бесплатного веб-интерфейса и можем постепенно развивать его.</p><a class="button button-primary" href="#connect">Вернуться к панели →</a></div></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#"><span class="brand-mark">T</span><span>Tapo<span class="brand-accent">VPN</span></span></a><span>© <span id="year"></span> TapoVPN. Независимый проект.</span><a href="#about">О проекте</a></footer>
+  <script src="script.js"></script>
+</body></html>
